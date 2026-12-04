@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="titulo_principal">TechSupport</string>
+    <string name="app_name">TechSupport</string>
+    <string name="subtitulo_principal">Incidencias técnicas registradas</string>
+
+    <string name="accion_nueva_incidencia">Nueva incidencia</string>
+    <string name="lista_actualizada">Lista actualizada</string>
+    <string name="incidencia_guardada">Incidencia guardada</string>
+    <string name="estado_actualizado">Estado actualizado</string>
+
+    <string name="titulo_nueva_incidencia">Nueva incidencia</string>
+    <string name="hint_titulo">Título de la incidencia</string>
+    <string name="hint_equipo_aula">Equipo o aula</string>
+    <string name="etiqueta_tipo">Tipo de incidencia</string>
+    <string name="seleccionar_tipo">Selecciona un tipo de incidencia</string>
+    <string name="hint_descripcion">Descripción</string>
+    <string name="fecha_boton">Fecha: %1$s</string>
+    <string name="hora_boton">Hora: %1$s</string>
+    <string name="guardar_incidencia">Guardar incidencia</string>
+    <string name="campo_obligatorio">Campo obligatorio</string>
+    <string name="error_tipo">Selecciona una imagen (tipo de incidencia)</string>
+
+    <string name="titulo_detalle">Detalle de la incidencia</string>
+    <string name="detalle_equipo_aula">Equipo / Aula: %1$s</string>
+    <string name="detalle_fecha">Fecha: %1$s</string>
+    <string name="detalle_hora">Hora: %1$s</string>
+    <string name="marcar_resuelta">Marcar como resuelta</string>
+    <string name="marcar_pendiente">Marcar como pendiente</string>
+
+    <string name="fecha_hora">%1$s · %2$s</string>
+    <string name="texto_pendiente">Pendiente</string>
+    <string name="texto_resuelta">Resuelta</string>
+
+    <string name="tipo_proyector">Proyector</string>
+    <string name="tipo_conexion">Conexión / red</string>
+    <string name="tipo_impresora">Impresora</string>
+    <string name="tipo_pantalla_digital">Pantalla / pizarra digital</string>
+    <string name="tipo_software">Software (Windows, macOS o Linux)</string>
+    <string name="tipo_periferico">Periférico (ratón, teclado…)</string>
+    <string name="tipo_monitor">Monitor</string>
+</resources>
